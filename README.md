@@ -1,9 +1,6 @@
 <h1 align="center">
   Hi there, Shinokawa desu~ ૮ ˶ᵔ ᵕ ᵔ˶ ა
 </h1>
-<p align="center">
-  <em>"Ideas matter more than syntax." 🪄✨</em>
-</p>
 
 ---
 

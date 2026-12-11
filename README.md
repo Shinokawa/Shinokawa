@@ -2,8 +2,6 @@
   Hi there, Shinokawa desu~ ૮ ˶ᵔ ᵕ ᵔ˶ ა
 </h1>
 
----
-
 <img align="right" src="B7E488C8A614A7D31464300A2EB8BDA9.jpg" width="190" alt="恋爱找我 我超甜"/>
 
 ### ☁️ About Me
